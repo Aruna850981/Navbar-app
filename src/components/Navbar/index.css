@@ -1,0 +1,38 @@
+/* Write your CSS here */
+.navbarCont {
+  height: 20vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  border: 1px solid grey;
+}
+.logo {
+  height: 5vh;
+}
+.head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.text {
+  text-decoration: none;
+  margin-right: 10px;
+}
+.themeBtn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+.btn {
+  height: 5vh;
+}
+.dark {
+  background-color: black;
+  color: white;
+}
+.light {
+  background-color: white;
+  color: black;
+}

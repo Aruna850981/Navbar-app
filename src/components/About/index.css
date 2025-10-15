@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.homeCont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.homeImg {
+  height: 40vh;
+}
+.dark {
+  background-color: black;
+  color: white;
+}
+.light {
+  background-color: white;
+  color: black;
+}
